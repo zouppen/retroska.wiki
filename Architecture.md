@@ -50,6 +50,14 @@ Use systemd inside containers if it helps you. It helps you to restart services 
 
 However, if someone has already made a container which can be just added to our distribution, there's no need to force the internal container design. It's more important that we don't need to maintain something by ourselves.
 
+### Use maintained software only
+
+If possible, we use maintained software only. That means we're not using Samba version 2.0 from 1999 but recent version shipped with Debian stable, which still has has LANMAN1 support.
+
+The point of containers is providing services for old software and hardware, not to be historical products themselves.
+
+However, if you'd like to provide a historical server in your network as a container (with QEMU or so), it's not a problem. Just tag it accordingly as *unmaintained* and be extra careful if interacting with the public Internet.
+
 ## History vs. fantasy
 
 When dealing with historical computing we need to think about if we want to give an authentic historical experience or do we want to push the limits by providing services and tools which didn't exist back then.
