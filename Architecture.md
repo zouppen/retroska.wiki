@@ -54,4 +54,4 @@ This is not a research project. It's providing tools for retro computing and we 
 
 While we can decide what tools we support on our project we are not throwing gasoline to the embers of old browser, editor, etc. wars out there. For example, we may include a service which only works on a specific version of Netscape but if someone sends a patch for making it work on IE as well, we would most likely accept that as well.
 
-Remember, most of the people shouting "AMIGAAA!" nowadays at demo parties were PC lamers back then. Or not even born yet. :-) Respect each other!
+Remember, probably the most of the people shouting *AMIGAAA!* nowadays at demo parties were PC lamers back then. Or not even born yet. :-) Respect each other!
