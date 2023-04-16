@@ -7,4 +7,4 @@ See [Architecture](Architecture) page for more background information about tags
 |`fantasy`|Is not an implementation of a historical protocol or otherwise is considered "not authentic". It may require a client which didn't exist in the 1990s.|
 |`legacy`|The server is based on unmaintained software such as an original UNIX system from 1995. Most likely vulnerable to numerous exploits.|
 |`bridge`|Provides a bridge between an old protocol and a modern one, such as IRC to Matrix bridge.|
-|`time-travel`|Tool for accessing information at specific time, such as Wayback machine proxy.|
+|`time‑travel`|Tool for accessing information at specific time, such as Wayback machine proxy.|
