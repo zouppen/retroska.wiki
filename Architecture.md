@@ -31,3 +31,9 @@ In case if there is a case where cross-dependency can't be avoided, document it 
 Services should not depend too much on Internet connectivity, if possible. When something can be processed or stored locally, do it.
 
 For example, HTTP retro proxy should process the content locally but for Internet Archive, of course, online access is fine.
+
+### Systemd is fine
+
+Use systemd inside containers if it helps you. It helps you to restart services if they crash and allows to do socket activation, among other things.
+
+However, if someone has already made a container which can be just added to our distribution, there's no need to force the internal container design. It's more important that we don't need to maintain something by ourselves.
