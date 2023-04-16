@@ -1,4 +1,4 @@
-## Core principles:
+## Network
 
 ### Service network isolation
 
@@ -13,3 +13,21 @@ If there are Ethernet tunnels between sites, DHCP packets must be blocked. Ether
 Services should not depend too much on Internet connectivity, if possible. When something can be processed or stored locally, do it.
 
 For example, HTTP retro proxy should process the content locally but for Internet Archive, of course, online access is fine.
+
+## Containers
+
+We do no ideological containerization but think it as real computers in a server room back then.
+
+### Do not fragment too much
+
+Grouping services is totally fine for things which people want to come in one package even though it consists of different services. 
+Some examples:
+
+* File server can serve both FTP and SMB.
+* Internet router can have DHCP, name server and time server
+
+### No unnecessary cross-dependencies
+
+If possible, service containers shouldn't depend from each other. You can have a file server in the retro network without a router if you don't want any Internet.
+
+In case if there is a case where cross-dependency can't be avoided, document it and make it intuitive for the user.
