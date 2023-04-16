@@ -8,12 +8,6 @@ Service containers should not access Internet via retro network. They should hav
 
 If there are Ethernet tunnels between sites, DHCP packets must be blocked. Ethernet L2 access allows playing IPX games but shouldn't cause IP routing issues.
 
-### No unnecessary cloud dependencies
-
-Services should not depend too much on Internet connectivity, if possible. When something can be processed or stored locally, do it.
-
-For example, HTTP retro proxy should process the content locally but for Internet Archive, of course, online access is fine.
-
 ## Containers
 
 We do no ideological containerization but think it as real computers in a server room back then.
@@ -31,3 +25,9 @@ Some examples:
 If possible, service containers shouldn't depend from each other. You can have a file server in the retro network without a router if you don't want any Internet.
 
 In case if there is a case where cross-dependency can't be avoided, document it and make it intuitive for the user.
+
+### No unnecessary cloud dependencies
+
+Services should not depend too much on Internet connectivity, if possible. When something can be processed or stored locally, do it.
+
+For example, HTTP retro proxy should process the content locally but for Internet Archive, of course, online access is fine.
