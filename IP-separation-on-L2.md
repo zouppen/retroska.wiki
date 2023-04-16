@@ -4,9 +4,9 @@ We use the concept of sub-subnet in site-to-site tunnelling. The whole network i
 
 Mild filtering on site-to-site L2 tunnels is done to avoid the most common issues:
 
-* Incoming DHCP packets are dropped. Prevents rogue DHCP.
-* Incoming ARP who-has packets of our own sub-subnet are dropped. Minimizes the exposure of IP misconfiguration.
-* Incoming IP packets with target IP outside of our own sub-subnet are dropped. Disallows the use of someone else's Internet gateway.
+* Incoming DHCP packets are dropped and logged. Prevents rogue DHCP.
+* Incoming ARP who-has packets of our own sub-subnet are dropped and logged. Minimizes the exposure of IP misconfiguration.
+* Incoming IP packets with target IP outside of our own sub-subnet are dropped and logged. Disallows the use of someone else's Internet gateway.
 * Outgoing DHCP packets are dropped to reduce network traffic.
 * Outgoing ARP who-has packets of our own sub-subnet are dropped. Reduces network traffic.
 * IPv6 is dropped, both directions. Introduced in 1995, but saw only little use during 1990s. Maybe add config option for this.
