@@ -54,7 +54,7 @@ However, if someone has already made a container which can be just added to our 
 
 When dealing with historical computing we need to think about if we want to give an authentic historical experience or do we want to push the limits by providing services and tools which didn't exist back then.
 
-### Infinite storage is fine
+### Let users to set their own limits
 
 Storage was expensive back then. Nowadays it's possible to provide one terabyte disk available as a network drive from your home. It's fine. If users want to limit it by themselves, let them share smaller disks. Don't limit them.
 
