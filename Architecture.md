@@ -62,7 +62,7 @@ Storage was expensive back then. Nowadays it's possible to provide one terabyte 
 
 When possible, tag your container or feature as *fantasy* if it is not based on tech available back then.
 
-For example, hypertext browsers were commonplace in the 1990s but dynamic web content was still in its infancy. So a proxy which makes modern web pages accessible and readable using Netscape 3, that's a fantasy service. It's very welcome, but should be tagged as one.
+For example, hypertext browsers were commonplace in the late 1990s but dynamic web content was still in its infancy. So a proxy which makes modern web pages accessible and readable using Netscape 3, that's a fantasy service. It's very welcome, but should be tagged as one.
 
 However, in case of HTTPS to HTTP proxy, a protocol translator for allowing user to communicate with modern computers but not mangling the payload, then I wouldn't consider it fantasy, just a compatibility tool.
 
