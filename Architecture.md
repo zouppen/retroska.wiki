@@ -52,7 +52,7 @@ However, if someone has already made a container which can be just added to our 
 
 ## History vs. fantasy
 
-When dealing with historical computing we need to think about if we want give authentic historical experience or how much we want to push the limits by providing services and tools which didn't exist back then.
+When dealing with historical computing we need to think about if we want to give an authentic historical experience or do we want to push the limits by providing services and tools which didn't exist back then.
 
 ### Infinite storage is fine
 
@@ -65,6 +65,10 @@ When possible, tag your container or feature as *fantasy* if it is not based on 
 For example, hypertext browsers were commonplace in the 1990s but dynamic web content was still in its infancy. So a proxy which makes modern web pages accessible and readable using Netscape 3, that's a fantasy service. It's very welcome, but should be tagged as one.
 
 However, in case of HTTPS to HTTP proxy, a protocol translator for allowing user to communicate with modern computers but not mangling the payload, then I wouldn't consider it fantasy, just a compatibility tool.
+
+### You've got a supercomputer
+
+When thinking about what was possible back then, consider your laptop or Raspberry Pi hosting Retroska as a server room hosting mainframes of that era. So if it's just much storage or computing power you are providing to your network, that's not fantasy. You just got too little money back then.
 
 ## Community guidelines
 
