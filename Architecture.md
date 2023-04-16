@@ -12,7 +12,7 @@ Service containers should not access Internet via retro network. They should hav
 
 If there are Ethernet tunnels between sites, DHCP packets and using your own gateway from another site must be blocked. Ethernet L2 access allows playing IPX games but shouldn't cause IP routing issues.
 
-Allowing IP broadcast packets between sites should be allowed to all or most services, for example Samba share browsing is very useful feature.
+Allowing IP broadcast packets between sites should be allowed to all or most services, for example Samba share browsing is a very useful feature.
 
 ### Protect yourself and the Internet
 
