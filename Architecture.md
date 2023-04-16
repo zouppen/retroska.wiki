@@ -72,7 +72,7 @@ When possible, tag your container or feature as *fantasy* if it is not based on 
 
 For example, hypertext browsers were commonplace in the late 1990s but dynamic web content was still in its infancy. So a proxy which makes modern web pages accessible and readable using Netscape 3, that's a fantasy service. It's very welcome, but should be tagged as one.
 
-However, in case of HTTPS to HTTP proxy, a protocol translator for allowing user to communicate with modern computers but not mangling the payload, then I wouldn't consider it fantasy, just a compatibility tool.
+However, in case of HTTPS to HTTP proxy, a protocol translator for allowing user to communicate with modern computers but not mangling the payload, then I wouldn't consider it fantasy, just a compatibility tool. Especially since there are lots of old websites still online, but those are served nowadays with HTTPS only, making the once accessible content beyond reach of old software.
 
 ### You've got a supercomputer
 
