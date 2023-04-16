@@ -50,7 +50,7 @@ Use systemd inside containers if it helps you. It helps you to restart services 
 
 However, if someone has already made a container which can be just added to our distribution, there's no need to force the internal container design. It's more important that we don't need to maintain something by ourselves.
 
-### Use maintained software only
+### Prefer maintained software
 
 If possible, we use maintained software only. That means we're not using Samba version 2.0 from 1999 but a recent version shipped with Debian stable, which still has has LANMAN1 support.
 
