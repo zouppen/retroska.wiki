@@ -36,7 +36,7 @@ In case if there is a case where cross-dependency can't be avoided, document it 
 
 ### No unnecessary cloud dependencies
 
-Services should not depend too much on Internet connectivity, if possible. When something can be processed or stored locally, do it.
+Services should not depend too much on Internet connectivity, if possible. When it's practical to process or store something locally, do it.
 
 For example, HTTP retro proxy should process the content locally but for Internet Archive, of course, online access is fine.
 
