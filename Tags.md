@@ -8,4 +8,4 @@ See [Architecture](Architecture) page for more background information about tags
 |`legacy`|The server is based on unmaintained software such as an original UNIX system from 1995. Most likely vulnerable to numerous exploits.|
 |`bridge`|Provides a bridge between an old protocol and a modern one, such as IRC to Matrix bridge.|
 |`time‑travel`|Tool for accessing information at specific time, such as Wayback machine proxy.|
-|`proprietary`|Contains software which is not free software (usually non-[DFSG](https://en.wikipedia.org/wiki/Debian_Free_Software_Guidelines)) but is redistributable.|
+|`proprietary`|Contains non-free software (usually non-[DFSG](https://en.wikipedia.org/wiki/Debian_Free_Software_Guidelines)) but is redistributable.|
