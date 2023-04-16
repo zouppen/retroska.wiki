@@ -1,4 +1,8 @@
+This project is about providing services for real hardware from the 1990s. The time range is not exact and may extend in the future but the point is to provide containers serving real computers, not emulators. Letting emulators to interact with the real hardware is in our scope, too.
+
 ## Network
+
+We are focused on Ethernet connectivity but open in supporting other means of data transfer, too.
 
 ### Service network isolation
 
