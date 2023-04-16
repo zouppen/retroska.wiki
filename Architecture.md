@@ -10,9 +10,9 @@ Service containers should not access Internet via retro network. They should hav
 
 ### Internet Protocol separation on L2
 
-If there are Ethernet tunnels between sites, DHCP packets and using your own gateway from another site must be blocked. Ethernet L2 access allows playing IPX games but shouldn't cause IP routing issues.
+We support Ethernet L2 site-to-site tunnels to allow playing of IPX games, browsing SMB shares, etc. However, some filtering of IP traffic is done to prevent the most common problem sources in a large L2 network.
 
-Allowing IP broadcast packets between sites should be allowed to all or most services, for example Samba share browsing is a very useful feature.
+See wiki page [IP separation on L2](IP-separation-on-L2) for details.
 
 ### Protect yourself and the Internet
 
