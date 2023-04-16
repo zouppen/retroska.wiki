@@ -80,10 +80,6 @@ When thinking about what was possible back then, consider your laptop or Raspber
 
 ## Community guidelines
 
-### Build your own community rules
-
-In this document we describe how the software is designed and how things are organized inside the developer and packaging community. However, you are free to use the software for any purpose while remembering no warranty is provided. Set up your own rules in your private network. When connecting LAN networks together with someone, it's a good practice to negotiate the network rules.
-
 ### Have fun while computing
 
 This is not a research project. It's about providing tools and services for retro computing and we don't aim for comprehensive support for all the protocols out there in the 1990s. If it's interesting or fun to you, then do it!
@@ -91,3 +87,7 @@ This is not a research project. It's about providing tools and services for retr
 While we can decide what tools we support on our project we are not throwing gasoline to the embers of old browser, editor, etc. wars out there. For example, we may include a service which only works on a specific version of Netscape but if someone sends a patch for making it work on IE as well, we might most likely accept that as well.
 
 Remember, probably the most of the people shouting *AMIGAAA!* nowadays at demo parties were PC lamers back then. Or not even born yet. :-) Respect each other!
+
+### Build your own community rules
+
+In this document we describe how the software is designed and how things are organized inside the developer and packaging community. However, you are free to use the software for any purpose while remembering no warranty is provided. Set up your own rules in your private network. When connecting LAN networks together with someone, it's a good practice to negotiate the network rules.
