@@ -80,6 +80,10 @@ When thinking about what was possible back then, consider your laptop or Raspber
 
 ## Community guidelines
 
+### Build your own community rules
+
+In this document we describe how the software is designed and how things are organized inside the developer and packaging community. However, you are free to use the software for any purpose while remembering no warranty is provided. Set up your own rules in your private network. When connecting LAN networks together with someone, it's a good practice to negotiate the network rules.
+
 ### Have fun while computing
 
 This is not a research project. It's about providing tools and services for retro computing and we don't aim for comprehensive support for all the protocols out there in the 1990s. If it's interesting or fun to you, then do it!
