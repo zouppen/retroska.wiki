@@ -10,4 +10,4 @@ See [Architecture](Architecture) page for more background information about tags
 |`time‑travel`|Tool for accessing information at specific time, such as Wayback machine proxy.|
 |`proprietary`|Contains non-free software (usually non-[DFSG](https://en.wikipedia.org/wiki/Debian_Free_Software_Guidelines)) but is redistributable.|
 |`cloud`|Requires access to a specific online service hosted on someone else's computer.|
-|`installer`|Requires software disk or CD images. Includes containerized historical commercial software.|
+|`installer`|Requires software disk or CD images. For example containerized historical commercial software.|
