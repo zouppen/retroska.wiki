@@ -56,7 +56,7 @@ If possible, we use maintained software only. That means we're not using Samba v
 
 The point of containers is providing services for old software and hardware, not to be historical products themselves.
 
-However, if you'd like to provide a historical server in your network as a container (with QEMU or so), it's not a problem. Just tag it accordingly as *legacy* and be extra careful if interacting with the public Internet.
+However, if you'd like to provide a historical server in your network as a container (with QEMU or so), it's not a problem. Just tag it accordingly as *historical* and be extra careful if interacting with the public Internet.
 
 ## History vs. fantasy
 
