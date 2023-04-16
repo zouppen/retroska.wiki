@@ -90,4 +90,4 @@ Remember, probably the most of the people shouting *AMIGAAA!* nowadays at demo p
 
 ### Build your own community rules
 
-In this document we describe how the software is designed and how things are organized inside the developer and packaging community. However, you are free to use the software for any purpose while remembering no warranty is provided. Set up your own rules in your private network. When connecting LAN networks together with someone, it's a good practice to negotiate the network rules.
+In this document we described how the software is designed and how things are organized inside the developer and packaging community. However, you are free to use the software for any purpose while remembering no warranty is provided. Set up your own rules in your private network. When connecting LAN networks together with someone, it's a good practice to negotiate the network rules.
