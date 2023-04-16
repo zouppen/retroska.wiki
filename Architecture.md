@@ -50,6 +50,22 @@ Use systemd inside containers if it helps you. It helps you to restart services 
 
 However, if someone has already made a container which can be just added to our distribution, there's no need to force the internal container design. It's more important that we don't need to maintain something by ourselves.
 
+## History vs. fantasy
+
+When dealing with historical computing we need to think about if we want give authentic historical experience or how much we want to push the limits by providing services and tools which didn't exist back then.
+
+### Infinite storage is fine
+
+Storage was expensive back then. Nowadays it's possible to provide one terabyte disk available as a network drive from your home. It's fine. If users want to limit it by themselves, let them share smaller disks. Don't limit them.
+
+### Tag fantasy services
+
+When possible, tag your container or feature as *fantasy* if it is not based on tech available back then.
+
+For example, hypertext browsers were commonplace in the 1990s but dynamic web content was still in its infancy. So a proxy which makes modern web pages accessible and readable using Netscape 3, that's a fantasy service. It's very welcome, but should be tagged as one.
+
+However, in case of HTTPS to HTTP proxy, a protocol translator for allowing user to communicate with modern computers but not mangling the payload, then I wouldn't consider it fantasy, just a compatibility tool.
+
 ## Community guidelines
 
 ### Have fun while computing
