@@ -9,6 +9,6 @@ Mild filtering on site-to-site L2 tunnels is done to avoid the most common issue
 * Incoming IP packets with target IP outside of our own sub-subnet are dropped. Disallows the use of someone else's Internet gateway.
 * Outgoing DHCP packets are dropped to reduce network traffic.
 * Outgoing ARP who-has packets of our own sub-subnet are dropped. Reduces network traffic.
-* IPv6 is dropped, both directions. introduced in 1995, but saw only little use during 1990s. Maybe add config option for this.
+* IPv6 is dropped, both directions. Introduced in 1995, but saw only little use during 1990s. Maybe add config option for this.
 
 NB! Joining any site-to-site network is totally voluntary and you can do it with your friends to connect to the same local area network. If you do, you should also agree on your network rules, e.g. what is considered fair behaviour.
