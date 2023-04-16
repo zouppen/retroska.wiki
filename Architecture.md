@@ -6,7 +6,15 @@ Service containers should not access Internet via retro network. They should hav
 
 ### Internet Protocol separation on L2
 
-If there are Ethernet tunnels between sites, DHCP packets must be blocked. Ethernet L2 access allows playing IPX games but shouldn't cause IP routing issues.
+If there are Ethernet tunnels between sites, DHCP packets and using your own gateway from another site must be blocked. Ethernet L2 access allows playing IPX games but shouldn't cause IP routing issues.
+
+Allowing IP broadcast packets between sites should be allowed to all or most services, for example Samba share browsing is very useful feature.
+
+### Protect yourself and the Internet
+
+Old computers often run old software which has many exploits known for decades. 
+
+For example, router firewall should stop SMTP and SMB to the outside world, in case your ISP doesn't do it. Inside the network or between tunnels, having fun with the old protocols should be allowed if not even promoted.
 
 ## Containers
 
@@ -37,3 +45,13 @@ For example, HTTP retro proxy should process the content locally but for Interne
 Use systemd inside containers if it helps you. It helps you to restart services if they crash and allows to do socket activation, among other things.
 
 However, if someone has already made a container which can be just added to our distribution, there's no need to force the internal container design. It's more important that we don't need to maintain something by ourselves.
+
+## Community guidelines
+
+### Have fun while computing
+
+This is not a research project. It's providing tools for retro computing and we don't aim for comprehensive support for all the protocols out there in the 1990s. If it's interesting or fun to you, then do it!
+
+While we can decide what tools we support on our project we are not throwing gasoline to the embers of old browser, editor, etc. wars out there. For example, we may include a service which only works on a specific version of Netscape but if someone sends a patch for making it work on IE as well, we would most likely accept that as well.
+
+Remember, most of the people shouting "AMIGAAA!" nowadays at demo parties were PC lamers back then. Or not even born yet. :-) Respect each other!
