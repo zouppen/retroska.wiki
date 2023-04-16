@@ -1,4 +1,4 @@
-Tags are used to mark features of a Retroska server. Being tagged doesn't mean it's bad, just something worth noting.
+Tags are used to mark features of a Retroska server. Being tagged doesn't mean it's bad, but just something worth noting.
 
 See [Architecture](Architecture) page for more background information about tags.
 
