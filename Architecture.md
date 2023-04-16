@@ -82,7 +82,7 @@ When thinking about what was possible back then, consider your laptop or Raspber
 
 ### Have fun while computing
 
-This is not a research project. It's providing tools and services for retro computing and we don't aim for comprehensive support for all the protocols out there in the 1990s. If it's interesting or fun to you, then do it!
+This is not a research project. It's about providing tools and services for retro computing and we don't aim for comprehensive support for all the protocols out there in the 1990s. If it's interesting or fun to you, then do it!
 
 While we can decide what tools we support on our project we are not throwing gasoline to the embers of old browser, editor, etc. wars out there. For example, we may include a service which only works on a specific version of Netscape but if someone sends a patch for making it work on IE as well, we might most likely accept that as well.
 
