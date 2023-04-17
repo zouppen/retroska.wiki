@@ -26,7 +26,7 @@ We do no ideological containerization but think it as real computers in a server
 
 ### Do not fragment too much
 
-Grouping services is totally fine for things which people want to come in one package even though it consists of different services. 
+Grouping of services is totally fine for things which people want to come in one package even though it consists of different services. 
 Some examples:
 
 * File server can serve both FTP and SMB.
